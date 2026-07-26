@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "targets": [
+      "ksp-datathon-2026-function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "ksp-ai-assistant",
+    "plugin": "zcatalyst-cli-plugin-react"
+  },
+  "slate": [
+    {
+      "name": "ksp-ai-assistant",
+      "source": "C:\\Users\\Sri Hari\\Desktop\\KSP-Datathon\\ksp-ai-assistant"
+    }
+  ]
+}

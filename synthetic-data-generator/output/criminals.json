@@ -1,0 +1,65 @@
+{
+  "table_name": "Criminals",
+  "columns": [
+    {
+      "column_name": "criminal_id",
+      "data_type": "text",
+      "is_mandatory": true
+    },
+    {
+      "column_name": "name",
+      "data_type": "text",
+      "is_mandatory": true
+    },
+    {
+      "column_name": "alias",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "age",
+      "data_type": "number",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "gender",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "district_id",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "district_name",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "crime_history",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "risk_level",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "criminal_status",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "gang_name",
+      "data_type": "text",
+      "is_mandatory": false
+    },
+    {
+      "column_name": "last_known_location",
+      "data_type": "text",
+      "is_mandatory": false
+    }
+  ]
+}

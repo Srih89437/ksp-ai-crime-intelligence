@@ -1,0 +1,151 @@
+station_id,station_name,district_id,district_name
+PS-001,Bagalkote Town Police Station,DST-01,Bagalkote
+PS-002,Bagalkote Rural Police Station,DST-01,Bagalkote
+PS-003,Bagalkote Traffic Police Station,DST-01,Bagalkote
+PS-004,Bagalkote East Police Station,DST-01,Bagalkote
+PS-005,Bagalkote West Police Station,DST-01,Bagalkote
+PS-006,Ballari Town Police Station,DST-02,Ballari
+PS-007,Ballari Rural Police Station,DST-02,Ballari
+PS-008,Ballari Traffic Police Station,DST-02,Ballari
+PS-009,Ballari East Police Station,DST-02,Ballari
+PS-010,Ballari West Police Station,DST-02,Ballari
+PS-011,Market Police Station,DST-03,Belagavi
+PS-012,Khade Bazar Police Station,DST-03,Belagavi
+PS-013,Tilakwadi Police Station,DST-03,Belagavi
+PS-014,APMC Yard Police Station,DST-03,Belagavi
+PS-015,Dharmapura Police Station,DST-04,Bengaluru Rural
+PS-016,Hosakote Police Station,DST-04,Bengaluru Rural
+PS-017,Nelamangala Police Station,DST-04,Bengaluru Rural
+PS-018,Doddaballapura Police Station,DST-04,Bengaluru Rural
+PS-019,Koramangala Police Station,DST-05,Bengaluru Urban
+PS-020,Whitefield Police Station,DST-05,Bengaluru Urban
+PS-021,Jayanagar Police Station,DST-05,Bengaluru Urban
+PS-022,Malleshwaram Police Station,DST-05,Bengaluru Urban
+PS-023,Indiranagar Police Station,DST-05,Bengaluru Urban
+PS-024,Central Crime Branch (CCB) Police Station,DST-05,Bengaluru Urban
+PS-025,Bidar Town Police Station,DST-06,Bidar
+PS-026,Bidar Rural Police Station,DST-06,Bidar
+PS-027,Bidar Traffic Police Station,DST-06,Bidar
+PS-028,Bidar East Police Station,DST-06,Bidar
+PS-029,Bidar West Police Station,DST-06,Bidar
+PS-030,Chamarajanagar Town Police Station,DST-07,Chamarajanagar
+PS-031,Chamarajanagar Rural Police Station,DST-07,Chamarajanagar
+PS-032,Chamarajanagar Traffic Police Station,DST-07,Chamarajanagar
+PS-033,Chamarajanagar East Police Station,DST-07,Chamarajanagar
+PS-034,Chamarajanagar West Police Station,DST-07,Chamarajanagar
+PS-035,Chikkaballapur Town Police Station,DST-08,Chikkaballapur
+PS-036,Chikkaballapur Rural Police Station,DST-08,Chikkaballapur
+PS-037,Chikkaballapur Traffic Police Station,DST-08,Chikkaballapur
+PS-038,Chikkaballapur East Police Station,DST-08,Chikkaballapur
+PS-039,Chikkaballapur West Police Station,DST-08,Chikkaballapur
+PS-040,Chikkamagaluru Town Police Station,DST-09,Chikkamagaluru
+PS-041,Chikkamagaluru Rural Police Station,DST-09,Chikkamagaluru
+PS-042,Chikkamagaluru Traffic Police Station,DST-09,Chikkamagaluru
+PS-043,Chikkamagaluru East Police Station,DST-09,Chikkamagaluru
+PS-044,Chikkamagaluru West Police Station,DST-09,Chikkamagaluru
+PS-045,Chitradurga Town Police Station,DST-10,Chitradurga
+PS-046,Chitradurga Rural Police Station,DST-10,Chitradurga
+PS-047,Chitradurga Traffic Police Station,DST-10,Chitradurga
+PS-048,Chitradurga East Police Station,DST-10,Chitradurga
+PS-049,Chitradurga West Police Station,DST-10,Chitradurga
+PS-050,Kadri Police Station,DST-11,Dakshina Kannada
+PS-051,Pandeshwar Police Station,DST-11,Dakshina Kannada
+PS-052,Barkeke Police Station,DST-11,Dakshina Kannada
+PS-053,Urwa Police Station,DST-11,Dakshina Kannada
+PS-054,Bunder Police Station,DST-11,Dakshina Kannada
+PS-055,Davanagere Town Police Station,DST-12,Davanagere
+PS-056,Davanagere Rural Police Station,DST-12,Davanagere
+PS-057,Davanagere Traffic Police Station,DST-12,Davanagere
+PS-058,Davanagere East Police Station,DST-12,Davanagere
+PS-059,Davanagere West Police Station,DST-12,Davanagere
+PS-060,Suburban Hubballi Police Station,DST-13,Dharwad
+PS-061,Vidyagiri Police Station,DST-13,Dharwad
+PS-062,Dharwad Town Police Station,DST-13,Dharwad
+PS-063,Navanagar Police Station,DST-13,Dharwad
+PS-064,Gadag Town Police Station,DST-14,Gadag
+PS-065,Gadag Rural Police Station,DST-14,Gadag
+PS-066,Gadag Traffic Police Station,DST-14,Gadag
+PS-067,Gadag East Police Station,DST-14,Gadag
+PS-068,Gadag West Police Station,DST-14,Gadag
+PS-069,Hassan Town Police Station,DST-15,Hassan
+PS-070,Hassan Rural Police Station,DST-15,Hassan
+PS-071,Hassan Traffic Police Station,DST-15,Hassan
+PS-072,Hassan East Police Station,DST-15,Hassan
+PS-073,Hassan West Police Station,DST-15,Hassan
+PS-074,Haveri Town Police Station,DST-16,Haveri
+PS-075,Haveri Rural Police Station,DST-16,Haveri
+PS-076,Haveri Traffic Police Station,DST-16,Haveri
+PS-077,Haveri East Police Station,DST-16,Haveri
+PS-078,Haveri West Police Station,DST-16,Haveri
+PS-079,Brahampur Police Station,DST-17,Kalaburagi
+PS-080,MB Nagar Police Station,DST-17,Kalaburagi
+PS-081,Chowk Police Station,DST-17,Kalaburagi
+PS-082,University PS Police Station,DST-17,Kalaburagi
+PS-083,Kodagu Town Police Station,DST-18,Kodagu
+PS-084,Kodagu Rural Police Station,DST-18,Kodagu
+PS-085,Kodagu Traffic Police Station,DST-18,Kodagu
+PS-086,Kodagu East Police Station,DST-18,Kodagu
+PS-087,Kodagu West Police Station,DST-18,Kodagu
+PS-088,Kolar Town Police Station,DST-19,Kolar
+PS-089,Kolar Rural Police Station,DST-19,Kolar
+PS-090,Kolar Traffic Police Station,DST-19,Kolar
+PS-091,Kolar East Police Station,DST-19,Kolar
+PS-092,Kolar West Police Station,DST-19,Kolar
+PS-093,Koppal Town Police Station,DST-20,Koppal
+PS-094,Koppal Rural Police Station,DST-20,Koppal
+PS-095,Koppal Traffic Police Station,DST-20,Koppal
+PS-096,Koppal East Police Station,DST-20,Koppal
+PS-097,Koppal West Police Station,DST-20,Koppal
+PS-098,Mandya Town Police Station,DST-21,Mandya
+PS-099,Mandya Rural Police Station,DST-21,Mandya
+PS-100,Mandya Traffic Police Station,DST-21,Mandya
+PS-101,Mandya East Police Station,DST-21,Mandya
+PS-102,Mandya West Police Station,DST-21,Mandya
+PS-103,Devaraja Police Station,DST-22,Mysuru
+PS-104,Lashkar Police Station,DST-22,Mysuru
+PS-105,Nazarbad Police Station,DST-22,Mysuru
+PS-106,Saraswathipuram Police Station,DST-22,Mysuru
+PS-107,Vidyaranyapuram Police Station,DST-22,Mysuru
+PS-108,Raichur Town Police Station,DST-23,Raichur
+PS-109,Raichur Rural Police Station,DST-23,Raichur
+PS-110,Raichur Traffic Police Station,DST-23,Raichur
+PS-111,Raichur East Police Station,DST-23,Raichur
+PS-112,Raichur West Police Station,DST-23,Raichur
+PS-113,Ramanagara Town Police Station,DST-24,Ramanagara
+PS-114,Ramanagara Rural Police Station,DST-24,Ramanagara
+PS-115,Ramanagara Traffic Police Station,DST-24,Ramanagara
+PS-116,Ramanagara East Police Station,DST-24,Ramanagara
+PS-117,Ramanagara West Police Station,DST-24,Ramanagara
+PS-118,Doddapet Police Station,DST-25,Shivamogga
+PS-119,Kote Police Station,DST-25,Shivamogga
+PS-120,Tunga Nagar Police Station,DST-25,Shivamogga
+PS-121,Vinoba Nagar Police Station,DST-25,Shivamogga
+PS-122,Tumakuru Town Police Station,DST-26,Tumakuru
+PS-123,Tumakuru Rural Police Station,DST-26,Tumakuru
+PS-124,Tumakuru Traffic Police Station,DST-26,Tumakuru
+PS-125,Tumakuru East Police Station,DST-26,Tumakuru
+PS-126,Tumakuru West Police Station,DST-26,Tumakuru
+PS-127,Udupi Town Police Station,DST-27,Udupi
+PS-128,Manipal Police Station,DST-27,Udupi
+PS-129,Malpe Police Station,DST-27,Udupi
+PS-130,Kaup Police Station,DST-27,Udupi
+PS-131,Uttara Kannada Town Police Station,DST-28,Uttara Kannada
+PS-132,Uttara Kannada Rural Police Station,DST-28,Uttara Kannada
+PS-133,Uttara Kannada Traffic Police Station,DST-28,Uttara Kannada
+PS-134,Uttara Kannada East Police Station,DST-28,Uttara Kannada
+PS-135,Uttara Kannada West Police Station,DST-28,Uttara Kannada
+PS-136,Vijayapura Town Police Station,DST-29,Vijayapura
+PS-137,Vijayapura Rural Police Station,DST-29,Vijayapura
+PS-138,Vijayapura Traffic Police Station,DST-29,Vijayapura
+PS-139,Vijayapura East Police Station,DST-29,Vijayapura
+PS-140,Vijayapura West Police Station,DST-29,Vijayapura
+PS-141,Yadgir Town Police Station,DST-30,Yadgir
+PS-142,Yadgir Rural Police Station,DST-30,Yadgir
+PS-143,Yadgir Traffic Police Station,DST-30,Yadgir
+PS-144,Yadgir East Police Station,DST-30,Yadgir
+PS-145,Yadgir West Police Station,DST-30,Yadgir
+PS-146,Vijayanagara Town Police Station,DST-31,Vijayanagara
+PS-147,Vijayanagara Rural Police Station,DST-31,Vijayanagara
+PS-148,Vijayanagara Traffic Police Station,DST-31,Vijayanagara
+PS-149,Vijayanagara East Police Station,DST-31,Vijayanagara
+PS-150,Vijayanagara West Police Station,DST-31,Vijayanagara

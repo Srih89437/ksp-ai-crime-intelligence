@@ -1,0 +1,26 @@
+crime_category,crime_type
+Cyber Crime,Cyber Fraud
+Cyber Crime,Online Scam
+Cyber Crime,Identity Theft
+Cyber Crime,Phishing & Extortion
+Violent Crime,Murder
+Violent Crime,Assault
+Violent Crime,Kidnapping
+Violent Crime,Armed Robbery
+Property Crime,Robbery
+Property Crime,Theft
+Property Crime,Commercial Burglary
+Property Crime,Vehicle Theft
+Financial Crime,Financial Fraud
+Financial Crime,Money Laundering
+Financial Crime,Counterfeiting
+Drug Crime,Drug Trafficking
+Drug Crime,Narcotics Possession
+Drug Crime,Smuggling
+Missing Persons,Missing Child
+Missing Persons,Missing Adult
+Women Safety,Harassment
+Women Safety,Domestic Violence
+Women Safety,Stalking
+Child Crime,Child Abuse
+Child Crime,Child Labor Exploitation
